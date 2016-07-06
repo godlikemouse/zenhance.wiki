@@ -39,3 +39,14 @@ By default, a route will render it's associated view.  In the case of /index/ind
     }
 
 In this way, the index action now uses the test.handlebars template located under the /application/views/scripts/index directory.  By disabling the renderer, the controller assumes responsibility for rendering the correct view.  The second argument passes in the data to be used with the template.
+
+## Controller Properties
+
+The following is a list of the default properties in every controller.
+
+| Name | Description |
+| ---- | ----------- |
+| disableRenderer | Defaults to false. This is the flag which disables the default template rendering pipeline. |
+| view | This is the default template view information passed to the template rendering pipeline and is accessible within the template. |
+| request | This is the current request object, for more information see the [Express documentation](http://expressjs.com/en/api.html) for the request object. |
+| response | This is the current response, for more information see the [Express documentation](http://expressjs.com/en/api.html) for the response object. |

@@ -8,10 +8,10 @@ Views will by default be given the context of the this.view object as populated 
 
     class IndexController {
 
-	indexAction(){
-	    this.view.title = 'Welcome to Zenhance';
-	    this.view.description = 'Looks like everything is working as expected.';
-	}
+        indexAction(){
+            this.view.title = 'Welcome to Zenhance';
+            this.view.description = 'Looks like everything is working as expected.';
+        }
 
     }
 

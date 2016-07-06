@@ -8,3 +8,13 @@ This sets up and executes the Zenhance server.
 
     var Z = require('zenhance');
     Z.run();
+
+## configuration
+
+This is the current configuration object available as a property.
+
+    //assuming Zenhance is already running
+    var Z = require('zenhance');
+
+    //display current configuration
+    console.info(Z.configuration);

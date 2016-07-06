@@ -7,3 +7,6 @@ A Zend Framework MVC like approach to building enterprise NodeJS applications.
 
 Documentation regarding implementing controllers and all associated functionality.
 
+## [View Documentation](View-Documentation)
+
+Documentation regarding views and templates.

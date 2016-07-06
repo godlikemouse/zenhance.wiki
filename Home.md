@@ -16,3 +16,5 @@ Documentation regarding views and templates.
 Documentation regarding models.
 
 ## [Zenhance API Documentation](Zenhance-API-Documentation)
+
+Documentation regarding the Zenhance API.

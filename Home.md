@@ -10,3 +10,9 @@ Documentation regarding implementing controllers and all associated functionalit
 ## [View Documentation](View-Documentation)
 
 Documentation regarding views and templates.
+
+## [Model Documentation](Model-Documentation)
+
+Documentation regarding models.
+
+## [Zenhance API]

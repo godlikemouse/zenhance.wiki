@@ -40,6 +40,20 @@ By default, a route will render it's associated view.  In the case of /index/ind
 
 In this way, the index action now uses the test.handlebars template located under the /application/views/scripts/index directory.  By disabling the renderer, the controller assumes responsibility for rendering the correct view.  The second argument passes in the data to be used with the template.
 
+## Request Parameters
+
+Request parameters are available in the request object as property "parameters".  For example if the url route to the index controller took the default form of /index/index/id/2016, then the parameter "id" would receive the value 2016.  The id would then be accessible from within the controller by accessing this.request.parameters.id.
+
+    'use strict';
+
+    class IndexController {
+
+        indexAction(){
+            var id = this.request.parameters.id;
+        }
+
+    }
+
 ## Controller Properties
 
 The following is a list of the default properties in every controller.

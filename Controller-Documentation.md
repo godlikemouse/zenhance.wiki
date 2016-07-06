@@ -1,6 +1,3 @@
-Controller Documentation
-========================
-
 ## Basic Routing
 
 Basic controller syntax requires that the controller object exist as a .js file under the /application/controllers directory and be named using Pascal case (ie. IndexController.js).  The following is a basic example.

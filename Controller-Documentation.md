@@ -31,3 +31,14 @@ By default, the above indexAction will match the route /index/index and /index. 
     }
 
 In this example, the indexAction will still handle all the default routes (ie. /index) however, all routes specified as /index/test will be forwarded to the testAction method.
+
+## Route Rendering
+
+By default, a route will render it's associated view.  In the case of /index/index the renderer attempts to render the index.handlebars template located under the /application/views/scripts/index directory.  You can however change the template behavior within a controller for a specific action using the following.
+
+    indexAction(){
+        this.disableRenderer = true;
+        this.reponse.render('index/test', this.view);
+    }
+
+In this way, the index action now uses the test.handlebars template located under the /application/views/scripts/index directory.  By disabling the renderer, the controller assumes responsibility for rendering the correct view.  The second argument passes in the data to be used with the template.

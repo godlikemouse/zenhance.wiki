@@ -16,3 +16,10 @@ Views will by default be given the context of the this.view object as populated 
     }
 
 In this example, the view object is receiving to new string variables, title and description.  Any information passed to the view will be accessible within the default view template.
+
+Utilizing the view information within the template easy simple.
+
+    <h1>{{title}}</h1>
+    <p>{{description}}</p>
+
+For more information on template syntax and documention for Handlebars please see the [Handlebars documentation](http://handlebarsjs.com/).

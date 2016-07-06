@@ -4,8 +4,12 @@ Working with Zenhance models requires that the model be placed under the /applic
     'use strict';
 
     class User {
-        this.firstName = '';
-        this.lastName = '';
+
+        constructor(){
+            this.firstName = "";
+            this.lastName = "";
+        }
+
     }
 
     module.exports = User;
@@ -27,7 +31,7 @@ This is an understandably simple class but it will work to show how the model sy
         }
     }
 
-As demonstrated above the User model was loaded by using the Z.model( modelName ) method of the Zenhance API.  Under the hood this method call piggybacks on the builtin NodeJS require method but sets the appropriate path location.  Let's next add a constructor to the User object and invoke it with some arguments.
+As demonstrated above the User model was loaded by using the Z.model( modelName ) method of the Zenhance API.  Under the hood this method call piggybacks on the builtin NodeJS require method but sets the appropriate path location.  Let's next add a constructor with arguments to the User object and invoke it.
 
     // User.js
     'use strict';

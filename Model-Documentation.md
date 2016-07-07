@@ -1,3 +1,5 @@
+##Models
+
 Working with Zenhance models requires that the model be placed under the /application/models directoryor a subdirectory therein.  The following is a simple example.
 
     // User.js
@@ -61,3 +63,24 @@ Now let's call it in the controller passing a first and last name.
     }
 
 The User model was once again instantiated but this time we passed first name 'Bob' and last name 'Dobalina' to the constructor.  Also, if you remember that song, it's now stuck in your head.
+
+## Subdirectory Models
+
+Models placed in a subdirectory under the /application/models directory can be access as one might expect by passing the subdirectory path to the model() method.  The following example shows how one would access the "Rake" model under the subdirectory of "tools".
+
+    // IndexController.js
+    'use strict';
+
+    var Z = require('zenhance');
+
+    class IndexController {
+    
+        indexAction(){
+            var rake = new (Z.model('tools/Rake'));
+
+            //do something important with the rake model
+            console.info(rake);
+        }
+    }
+
+Keep in mind that individual operating systems may make the case sensitive, so be aware of the case you are using for both the subdirectories as well as the model file names.

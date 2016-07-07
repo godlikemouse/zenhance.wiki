@@ -29,6 +29,22 @@ By default, the above indexAction will match the route /index/index and /index. 
 
 In this example, the indexAction will still handle all the default routes (ie. /index) however, all routes specified as /index/test will be forwarded to the testAction method.
 
+## Custom Routing
+
+Custom routes can be defined in the /application/configs/routes.json file.  Each routes entry should be an object with a defined "route", "controller" and "action".  The following is a simple example which takes a custom route of /user/:id and maps it to the UserController and the indexAction.
+
+    {
+        "routes" : [
+            {
+                "route" : "/user/:id",
+                "controller" : "user",
+                "action" : "index"
+            }
+        ]
+    }
+
+The above will match any route which takes the form of /user/12345 and invoke the indexAction method of the UserController.
+
 ## Route Rendering
 
 By default, a route will render it's associated view.  In the case of /index/index the renderer attempts to render the index.handlebars template located under the /application/views/scripts/index directory.  You can however change the template behavior within a controller for a specific action using the following.

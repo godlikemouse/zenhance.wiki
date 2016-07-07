@@ -66,7 +66,7 @@ The User model was once again instantiated but this time we passed first name 'B
 
 ## Subdirectory Models
 
-Models placed in a subdirectory under the /application/models directory can be access as one might expect by passing the subdirectory path to the model() method.  The following example shows how one would access the "Rake" model under the subdirectory of "tools".
+Models placed in a subdirectory under the /application/models directory can be access as one might expect by passing the subdirectory path to the model() method.  The following example shows how one would access the "Rake" model under the subdirectory of "Tools".
 
     // IndexController.js
     'use strict';
@@ -76,7 +76,7 @@ Models placed in a subdirectory under the /application/models directory can be a
     class IndexController {
     
         indexAction(){
-            var rake = new (Z.model('tools/Rake'));
+            var rake = new (Z.model('Tools/Rake'));
 
             //do something important with the rake model
             console.info(rake);

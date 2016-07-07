@@ -6,8 +6,7 @@ Retrieves the model specified by the modelName argument.  Please note that all m
 
 This sets up and executes the Zenhance server.
 
-    var Z = require('zenhance');
-    Z.run();
+    require('zenhance').run();
 
 ## configuration
 

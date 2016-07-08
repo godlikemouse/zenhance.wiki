@@ -8,6 +8,30 @@ This is the current configuration object available as a property.
     //display current configuration
     console.info(Z.configuration);
 
+## configuration.safeString
+
+A user configurable function used by the template engine to return HTML content for partials and layouts.  The function receives a single html argument and must return the template specific object for rendering raw HTML content.  The following example is the default [Handlebars](http://handlebarsjs.com/) implementation.
+
+    // /application/Bootstrap.js
+    'use strict';
+
+    var Z = require('zenhance');
+    var Handlebars = require('handlebars');
+
+    class Bootstrap {
+
+        initSafeString(){
+            Z.configuration.safeString = function(html){
+                return new Handlebars.SafeString(html);
+            }
+        }
+
+    }
+
+In this way when the application starts the initSafeString() method will be invoked an assign a safeString method.  If you are using a template engine other than Handlebars then you will need to implement your own working configuration.safeString method.
+
+    
+
 ## controller( controllerName )
 
 Retrieves the controller class specified by the controllerName argument.  Please note that all controllers must be stored under the /application/controllers directory or a subdirectory therein.  For an example of the model format see the [Controller Documentation](Controller-Documentation).

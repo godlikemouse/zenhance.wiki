@@ -28,7 +28,7 @@ A user configurable function used by the template engine to return HTML content 
 
     }
 
-In this way when the application starts the initSafeString() method will be invoked an assign a safeString method.  If you are using a template engine other than Handlebars then you will need to implement your own working configuration.safeString method.
+In this way when the application starts the initSafeString() method will be invoked an assign a safeString method.  If you are using a template engine other than [Handlebars](http://handlebarsjs.com/) then you will need to implement your own working configuration.safeString method.
 
     
 

@@ -38,12 +38,13 @@ Custom routes can be defined in the /application/configs/routes.json file.  Each
             {
                 "route" : "/user/:id",
                 "controller" : "user",
-                "action" : "index"
+                "action" : "index",
+                "verb" : "get"
             }
         ]
     }
 
-The above will match any route which takes the form of /user/12345 and invoke the indexAction method of the UserController.  The matching :id parameter of 12345 is then in turn available to the controller action as a parameter value "this.request.parameters.id".
+The above will match any route which takes the form of /user/12345 and invoke the indexAction method of the UserController.  The matching :id parameter of 12345 is then in turn available to the controller action as a parameter value "this.request.parameters.id".  The "verb" parameter specifies the request verb to acknowledge.  Both the "action" and "verb" parameters are optional and will default to "index" and "all" respectively.
 
 ## Route Rendering
 

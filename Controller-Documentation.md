@@ -43,7 +43,7 @@ Custom routes can be defined in the /application/configs/routes.json file.  Each
         ]
     }
 
-The above will match any route which takes the form of /user/12345 and invoke the indexAction method of the UserController.
+The above will match any route which takes the form of /user/12345 and invoke the indexAction method of the UserController.  The matching :id parameter of 12345 is then in turn available to the controller action as a parameter value "this.request.parameters.id".
 
 ## Route Rendering
 

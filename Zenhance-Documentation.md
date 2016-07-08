@@ -3,18 +3,12 @@ Zenhance
 
 A Zend Framework MVC like approach to building enterprise NodeJS applications.
 
-#### [Controller Documentation](Controller-Documentation)
+## The MVC Framework
 
-Documentation regarding implementing controllers and all associated functionality.
+The Zenhance framework is mainly comprised of controllers, models and views with support for additional library and configuration files.  Requests are automatically routed to corresponding controllers and actions based on the url requested. For more information on how routes work or how to implement custom routing see [Basic Routing](Controller-Documentation#basic-routing) and [Controller Documentation](Controller-Documentation#custom-routing) documentation.
 
-#### [View Documentation](View-Documentation)
+The controller handles the requests directly and hands the specific request over to a corresponding action.  The action then in turn performs any logical routines required and passes data over to the view.  By default, Zenhance ships with [Handlebars](http://handlebarsjs.com/) as the default template engine.  The view intern is responsible for handling the rendering of client content unless overridden by the controller action.  For more information on views see the [View Documentation](View-Documentation).
 
-Documentation regarding views and templates.
+Models are developed to handle the logical objects of the application and exist as separate code components.  These models can then be utilized in both the controller and view when required.  For more information on models see the [Model Documentation](Model-Documentation).
 
-#### [Model Documentation](Model-Documentation)
-
-Documentation regarding models.
-
-#### [Zenhance API Documentation](Zenhance-API-Documentation)
-
-Documentation regarding the Zenhance API.
+Additional libraries can be reused and imported into the project by way of the library folder and library API.  For more information on library usage see the [Library Documentation](Library-Documentation).

@@ -8,6 +8,25 @@ This is the current configuration object available as a property.
     //display current configuration
     console.info(Z.configuration);
 
+| Parameter Name | Description | Default Value |
+| -------------- | ----------- | ------------- |
+| path.root      | The application root path (path.dirname(require.main.filename)). | / |
+| path.application | The application path. | /application |
+| path.library | The library path. | /library |
+| path.configs | The configs path. | /application/configs |
+| path.controllers | The controllers path. | /application/controllers |
+| path.models | The models path. | /application/models |
+| path.views | The views path. | /application/views |
+| path.layouts | The layouts path. | /application/layouts |
+| path.scripts | The view scripts path. | /application/views/scripts |
+| path.public | The public path. | /public |
+| encoding | The encoding type to use for reading/writing files. | "UTF-8" |
+| server.port | The port to use for the application. | 3000 |
+| server.static | An array of directories to use for static content. | ["public"] |
+| template.engine | The extension and template engine to use for views. | "handlebars" |
+| template.layout | The default layout name to use for rendering views. | null |
+| error.reporting | Whether or not to report application errors to the client. | true |
+
 ## configuration.template.safeString
 
 A user configurable function used by the template engine to return HTML content for partials and layouts.  The function receives a single html argument and must return the template specific object for rendering raw HTML content.  The following example is the default [Handlebars](http://handlebarsjs.com/) implementation.

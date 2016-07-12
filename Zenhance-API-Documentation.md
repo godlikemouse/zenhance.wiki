@@ -62,7 +62,7 @@ The above example will load and retrieve the controller located at /application/
 
 ## express.application
 
-The ExpressJS application property retrieves the currently configured ExpressJS application instance.  This can be used for customization outside the bounds of what the Zenhance MVC provides.
+The [Express](http://expressjs.com/en/api.html) application property retrieves the currently configured [Express](http://expressjs.com/en/api.html) application instance.  This can be used for customization outside the bounds of what the Zenhance MVC provides.
 
 ## library( libraryName )
 

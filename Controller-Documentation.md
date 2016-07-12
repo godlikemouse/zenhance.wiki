@@ -2,6 +2,8 @@
 
 Basic controller syntax requires that the controller object exist as a .js file under the /application/controllers directory and be named using Pascal case (ie. IndexController.js).  The following is a basic example.
 
+    // /application/controllers/IndexController.js
+
     'use strict';
 
     class IndexController {
@@ -13,6 +15,8 @@ Basic controller syntax requires that the controller object exist as a .js file 
     }
 
 By default, the above indexAction will match the route /index/index and /index.  The default action for a non-specified action is index.  To specify another action for example test, use the following.
+
+    // /application/controllers/IndexController.js
 
     'use strict';
 
@@ -33,6 +37,8 @@ In this example, the indexAction will still handle all the default routes (ie. /
 
 Custom routes can be defined in the /application/configs/routes.json file.  Each routes entry should be an object with a defined "route", "controller" and "action".  The following is a simple example which takes a custom route of /user/:id and maps it to the UserController and the indexAction.
 
+    // /application/configs/routes.json
+
     {
         "routes" : [
             {
@@ -50,6 +56,8 @@ The above will match any route which takes the form of /user/12345 and invoke th
 
 By default, a route will render it's associated view.  In the case of /index/index the renderer attempts to render the index.handlebars template located under the /application/views/scripts/index directory.  You can however change the template behavior within a controller for a specific action using the following.
 
+    // /application/controllers/IndexController.js
+
     indexAction(){
         this.disableRenderer = true;
         this.reponse.render('index/test', this.view);
@@ -61,6 +69,7 @@ In this way, the index action now uses the test.handlebars template located unde
 
 Request parameters are available in the request object as property "parameters".  For example if the url route to the index controller took the default form of /index/index/id/2016, then the parameter "id" would receive the value 2016.  The id would then be accessible from within the controller by accessing this.request.parameters.id.
 
+    // /application/controllers/IndexController.js
     'use strict';
 
     class IndexController {
@@ -101,6 +110,7 @@ Modules can be defined to perform special behavior such as REST controllers, AJA
 When the above route is resolved it will look for a controller file located at /application/modules/rest/controllers/UserController.js, the module name replaces the path value /application/modules/{module-name}/controllers, the controller specified as "user" requires that a "UserController.js" be used and with no specified action, the default action will be "indexAction".  It is worth mentioning as well that verbs can be used to direct specific method types ("post", "get", etc.) to different handlers in the same way as used by basic routing.  The controller in turn may look something like this.
 
     // /application/modules/rest/controllers/UserController.js
+
     'use strict';
 
     class UserController {

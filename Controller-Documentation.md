@@ -44,7 +44,7 @@ Custom routes can be defined in the /application/configs/routes.json file.  Each
         ]
     }
 
-The above will match any route which takes the form of /user/12345 and invoke the indexAction method of the UserController.  The matching :id parameter of 12345 is then in turn available to the controller action as a parameter value "this.request.parameters.id".  The "verb" parameter specifies the request verb to acknowledge.  Both the "action" and "verb" parameters are optional and will default to "index" and "all" respectively.
+The above will match any route which takes the form of /user/12345 and invoke the indexAction method of the UserController.  The matching :id parameter of 12345 is then in turn available to the controller action as a parameter value "this.request.parameters.id".  The "verb" parameter specifies the request verb to acknowledge.  Both the "action" and "verb" parameters are optional and will default to "index" and "all" respectively.  Optionally a "module" name can be specified for module routing, for more information see [Module Routing](#Module-Routing)
 
 ## Route Rendering
 
@@ -81,3 +81,35 @@ The following is a list of the default properties in every controller.
 | view | This is the default template view information passed to the template rendering pipeline and is accessible within the template. |
 | request | This is the current request object, for more information see the [Express documentation](http://expressjs.com/en/api.html) for the request object. |
 | response | This is the current response, for more information see the [Express documentation](http://expressjs.com/en/api.html) for the response object. |
+
+## Module Routing
+
+Modules can be defined to perform special behavior such as REST controllers, AJAX controllers, etc..  Module routes are defined in the /application/config/routes.json file.  The following is a simple example of a JSON REST controller.
+
+    // /application/configs/routes.json
+
+    {
+        "routes" : [
+            {
+                "route" : "/rest/user",
+                "module" : "rest",
+                "controller" : "user"
+            }
+        ]
+    }
+
+When the above route is resolved it will look for a controller file located at /application/modules/rest/controllers/UserController.js, the module name replaces the path value /application/modules/{module-name}/controllers, the controller specified as "user" requires that a "UserController.js" be used and with no specified action, the default action will be "indexAction".  It is worth mentioning as well that verbs can be used to direct specific method types ("post", "get", etc.) to different handlers in the same way as used by basic routing.  The controller in turn may look something like this.
+
+    // /application/modules/rest/controllers/UserController.js
+    'use strict';
+
+    class UserController {
+
+        indexAction(){
+            this.disableRenderer = true;
+            this.response.send(JSON.stringify({hello: "world"}));
+        }
+
+    }
+
+In this way, any route and be used and mapped to a module.

@@ -51,7 +51,7 @@ In this way when the application starts the initSafeString() method will be invo
 
     
 
-## controller( controllerName, moduleName /* optional */ )
+## controller( controllerName, moduleName )
 
 Retrieves the controller class specified by the controllerName argument.  Please note that all controllers must be stored under the /application/controllers directory or a subdirectory therein.  For an example of the model format see the [Controller Documentation](Controller-Documentation).  If the optional moduleName argument is specified, then the matching controller found at /application/modules/{module-name}/controllers/{ControllerName}.js will be used.
 

@@ -60,6 +60,11 @@ Retrieves the controller class specified by the controllerName argument.  Please
 
 The above example will load and retrieve the controller located at /application/controllers/IndexController.js.
 
+    var Z = require('zenhance');
+    var indexController = Z.controller('IndexController', 'rest');
+
+The above example will load and retrieve the module controller located at /application/modules/rest/controllers/IndexController.js.    
+
 ## express.application
 
 The [Express](http://expressjs.com/en/api.html) application property retrieves the currently configured [Express](http://expressjs.com/en/api.html) application instance.  This can be used for customization outside the bounds of what the Zenhance MVC provides.

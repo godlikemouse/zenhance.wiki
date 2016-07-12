@@ -22,7 +22,7 @@ This is the current configuration object available as a property.
 | path.public | The public path. | /public |
 | encoding | The encoding type to use for reading/writing files. | "UTF-8" |
 | server.port | The port to use for the application. | 3000 |
-| server.static | An array of directories to use for static content. | ["public"] |
+| server.static | An array of directories or files used to server static content. | ["/public", "/favicon.ico"] |
 | template.engine | The extension and template engine to use for views. | "handlebars" |
 | template.layout | The default layout name to use for rendering views. | null |
 | error.reporting | Whether or not to report application errors to the client. | true |
@@ -59,6 +59,10 @@ Retrieves the controller class specified by the controllerName argument.  Please
     var indexController = Z.controller('IndexController');
 
 The above example will load and retrieve the controller located at /application/controllers/IndexController.js.
+
+## express.application
+
+The ExpressJS application property retrieves the currently configured ExpressJS application instance.  This can be used for customization outside the bounds of what the Zenhance MVC provides.
 
 ## library( libraryName )
 

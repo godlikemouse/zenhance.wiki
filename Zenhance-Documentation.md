@@ -3,6 +3,8 @@ Zenhance
 
 A Zend Framework MVC like approach to building enterprise NodeJS applications.
 
+Zenhance does a lot of the heavy lifting for you such as auto routing to controllers and views, automatic caching and optimization as well as loading and unloading of modified files.  This leaves you the developer more time to focus on developing your application without the need to start and restart the node server.
+
 ## The MVC Framework
 
 The Zenhance framework is mainly comprised of controllers, models and views with support for additional library and configuration files.  The Zenhance framework is built on top of [Express](http://expressjs.com/) and makes use of it's routing and parameter management system.  Requests are automatically routed to corresponding controllers and actions based on the url requested. For more information on how routes work or how to implement custom routing see [Basic Routing](Controller-Documentation#basic-routing) and [Controller Documentation](Controller-Documentation#custom-routing) documentation.  Static file locations are customizable and are by default served out of the public directory.

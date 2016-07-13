@@ -91,6 +91,27 @@ The following is a list of the default properties in every controller.
 | request | This is the current request object, for more information see the [Express documentation](http://expressjs.com/en/api.html) for the request object. |
 | response | This is the current response, for more information see the [Express documentation](http://expressjs.com/en/api.html) for the response object. |
 
+## Controller Constructor
+
+By default, a configuration object is passed in giving the constructor access to all of the properties and methods of the current controller instance.  After the constructor, the same configuration properties and methods are available by accessing the "this" instance property.
+
+    // /application/controllers/IndexController.js
+    'use strict';
+
+    class IndexController {
+
+        constructor(config){
+            config.view.hello = "world";
+        }
+
+        indexAction(){
+            console.info(this.view.hello); // "world"
+        }
+
+    }
+
+This gives the developer the power to control any of the parameters used in the controller such as disabling layouts and renderers to defining new properties and methods.
+
 ## Module Routing
 
 Modules can be defined to perform special behavior such as REST controllers, AJAX controllers, etc..  Module routes are defined in the /application/config/routes.json file.  The following is a simple example of a JSON REST controller.

@@ -11,8 +11,8 @@ Helpers are functions used in controllers and views.  Custom helpers can be intr
 The above example shows how to view the currently defined helpers.
 
 ## Built In Helpers
-* headScript()
-* headLink()
+* [headScript()](Helpers-Documentation#registryheadscript)
+* [headLink()](Helpers-Documentation#registryheadlink)
 
 ## registry.headLink()
 

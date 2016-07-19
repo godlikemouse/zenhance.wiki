@@ -84,7 +84,7 @@ Retrieves the model specified by the modelName argument.  Please note that all m
 
 ## registry
 
-Retrieves the Zenhance registry object.  For more information see the Registry object documentation.
+Retrieves the Zenhance registry object.  For more information see the [Registry documentation](Registry-Documentation).
 
 ## run()
 

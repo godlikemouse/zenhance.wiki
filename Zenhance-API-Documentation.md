@@ -82,6 +82,10 @@ The above example will load and retrieve the library resource located at /librar
 
 Retrieves the model specified by the modelName argument.  Please note that all models must be stored under the /application/models directory or a subdirectory therein.  For an example of the model format see the [Model Documentation](Model-Documentation).
 
+## registry
+
+Retrieves the Zenhance registry object.  For more information see the Registry object documentation.
+
 ## run()
 
 This sets up and executes the Zenhance server.

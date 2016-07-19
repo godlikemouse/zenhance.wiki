@@ -50,7 +50,7 @@ The above example will add the /public/css/my-file.css to the head link which ca
 
     <html>
         <head>
-            {{headLink}}
+            {{helpers.headLink}}
         </head>
         ...
     </html>
@@ -93,7 +93,7 @@ The above example will add the /public/js/my-file.js to the head script which ca
 
     <html>
         <head>
-            {{headScript}}
+            {{helpers.headScript}}
         </head>
         ...
     </html>
@@ -113,3 +113,16 @@ Custom helpers can be defined by adding a function to the helpers registry objec
             return `This is from myHelper: ${value}`;
         }
     }    
+
+The above example defines a new custom helper called myHelper, which can then be used in the view.
+
+    // /application/views/scripts/index/index.handlebars
+
+    <html>
+        <head>...</head>
+        <html>
+            {{helpers.myHelper 'Hello World'}}
+        </html>
+    </html>
+
+The above view code will render out "This is from myHelper: Hello World".

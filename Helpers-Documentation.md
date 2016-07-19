@@ -100,3 +100,16 @@ The above example will add the /public/js/my-file.js to the head script which ca
 
 The above example will render all script files currently in the headScript object.
 
+## Custom Helpers
+
+Custom helpers can be defined by adding a function to the helpers registry object.
+
+    // /application/Bootstrap.js
+
+    var Z = require('zenhance');
+
+    initMyHelper(){
+        Z.registry.helpers.myHelper = function(value){
+            return `This is from myHelper: ${value}`;
+        }
+    }    

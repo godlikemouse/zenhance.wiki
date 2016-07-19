@@ -1,9 +1,5 @@
 Helpers are functions used in controllers and views.  Custom helpers can be introduced through the Registry.  For more information on the Registry see the [Registry Documentation](Registry-Documentation).
 
-Built in helpers:
-* headScript()
-* headLink()
-
     // /application/Bootstrap.js
 
     var Z = require('zenhance');
@@ -13,6 +9,10 @@ Built in helpers:
     }
 
 The above example shows how to view the currently defined helpers.
+
+## Built In Helpers
+* headScript()
+* headLink()
 
 ## registry.headLink()
 

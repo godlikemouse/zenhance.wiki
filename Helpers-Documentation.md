@@ -1,3 +1,7 @@
+## Built In Helpers
+* [headScript()](Helpers-Documentation#registryheadscript)
+* [headLink()](Helpers-Documentation#registryheadlink)
+
 Helpers are functions used in controllers and views.  Custom helpers can be introduced through the Registry.  For more information on the Registry see the [Registry Documentation](Registry-Documentation).
 
     // /application/Bootstrap.js
@@ -9,10 +13,6 @@ Helpers are functions used in controllers and views.  Custom helpers can be intr
     }
 
 The above example shows how to view the currently defined helpers.
-
-## Built In Helpers
-* [headScript()](Helpers-Documentation#registryheadscript)
-* [headLink()](Helpers-Documentation#registryheadlink)
 
 ## registry.headLink()
 

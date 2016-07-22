@@ -138,7 +138,7 @@ When the above route is resolved it will look for a controller file located at /
 
         indexAction(){
             this.disableRenderer = true;
-            this.response.send(JSON.stringify({hello: "world"}));
+            this.response.json({hello: "world"});
         }
 
     }

@@ -117,9 +117,9 @@ By default, a configuration object is passed in giving the constructor access to
 
 This gives the developer the power to control any of the parameters used in the controller such as disabling layouts and renderers to defining new properties and methods.
 
-### redirect( path )
+### layout.setLayout( layout )
 
-Redirects the current controller action to a new controller and action.
+Sets the layout to be used with the controller or action.
 
 // /application/controllers/IndexController.js
     'use strict';
@@ -127,12 +127,12 @@ Redirects the current controller action to a new controller and action.
     class IndexController {
 
         indexAction(){
-            this.redirect("user/login);
+            this.layout.setLayout('tablet');
         }
 
     }    
 
-The above example redirects the controller route to the "login" action of the "user" controller. 
+The above example sets the layout to "tablet". 
 
 ## Module Routing
 

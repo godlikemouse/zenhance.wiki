@@ -87,6 +87,7 @@ The following is a list of the default properties in every controller.
 | Name | Description |
 | ---- | ----------- |
 | disableRenderer | Defaults to false. This is the flag which disables the default template rendering pipeline. |
+| layout | The layout object of the current view. |
 | view | This is the default template view information passed to the template rendering pipeline and is accessible within the template. |
 | request | This is the current request object, for more information see the [Express documentation](http://expressjs.com/en/api.html) for the request object. |
 | response | This is the current response, for more information see the [Express documentation](http://expressjs.com/en/api.html) for the response object. |
@@ -111,6 +112,23 @@ By default, a configuration object is passed in giving the constructor access to
     }
 
 This gives the developer the power to control any of the parameters used in the controller such as disabling layouts and renderers to defining new properties and methods.
+
+## redirect( path )
+
+Redirects the current controller action to a new controller and action.
+
+// /application/controllers/IndexController.js
+    'use strict';
+
+    class IndexController {
+
+        indexAction(){
+            this.redirect("user/login);
+        }
+
+    }    
+
+The above example redirects the controller route to the "login" action of the "user" controller. 
 
 ## Module Routing
 

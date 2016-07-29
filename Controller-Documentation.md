@@ -100,6 +100,18 @@ The following is a list of the default methods in every controller.
 
 By default, a configuration object is passed in giving the constructor access to all of the properties and methods of the current controller instance.  After the constructor, the same configuration properties and methods are available by accessing the "this" instance property.
 
+The config object has the following structure.
+
+    {
+        view: {},
+        request: ...,
+        response: ...,
+        layout: ...,
+        helpers: ...
+    }
+
+The following as an example of config constructor usage.
+
     // /application/controllers/IndexController.js
     'use strict';
 

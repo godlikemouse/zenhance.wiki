@@ -26,6 +26,8 @@ This is the current configuration object available as a property.
 | template.engine | The extension and template engine to use for views. | "handlebars" |
 | template.layout | The default layout name to use for rendering views. | null |
 | error.reporting | Whether or not to report application errors to the client. | true |
+| verbose.route | Show verbose routing messages. | false |
+| verbose.cache | Show verbose caching messages. | false |
 
 In the application.json file the following dynamic values can be used.
 
